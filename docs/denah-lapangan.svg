@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="85 235 1110 630" font-family="Arial, sans-serif" font-size="18" fill="#222">
+<defs><marker id="p" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#d98200"/></marker></defs>
+<rect x="85" y="235" width="1110" height="630" fill="#fff"/>
+<text x="125" y="275" font-size="22" font-weight="bold">Denah lapangan dan urutan misi (skematis)</text>
+<rect x="125" y="306" width="1030" height="516" fill="#f1f1f1" stroke="#777" stroke-width="6"/>
+<rect x="867" y="733" width="26" height="34" fill="#0a6fdc"/><rect x="460" y="677" width="28" height="14" fill="#0a6fdc"/><rect x="506" y="728" width="28" height="14" fill="#3db84a"/>
+<path d="M827 690 C826 679 825 644 821 624 C817 604 803 586 804 568 C805 550 828 541 826 518 C824 495 811 451 790 430 C769 409 730 400 698 394 C666 388 634 390 601 394 C568 398 523 406 500 420 C477 434 474 458 463 477 C452 496 442 514 437 532 C432 550 432 566 433 584 C434 602 433 619 440 640 C447 661 452 698 474 712 C496 726 514 716 575 722 C636 728 794 746 838 751" fill="none" stroke="#d98200" stroke-width="4" stroke-dasharray="10 7" marker-end="url(#p)"/>
+<circle cx="601" cy="359" r="7" fill="#2f9e3b"/>
+<circle cx="634" cy="359" r="7" fill="#2f9e3b"/>
+<circle cx="667" cy="359" r="7" fill="#2f9e3b"/>
+<circle cx="698" cy="359" r="7" fill="#2f9e3b"/>
+<circle cx="429" cy="477" r="7" fill="#2f9e3b"/>
+<circle cx="403" cy="532" r="7" fill="#2f9e3b"/>
+<circle cx="398" cy="584" r="7" fill="#2f9e3b"/>
+<circle cx="861" cy="518" r="7" fill="#2f9e3b"/>
+<circle cx="839" cy="568" r="7" fill="#2f9e3b"/>
+<circle cx="856" cy="624" r="7" fill="#2f9e3b"/>
+<circle cx="861" cy="751" r="7" fill="#2f9e3b"/>
+<circle cx="601" cy="428" r="7" fill="#d03a3a"/>
+<circle cx="634" cy="428" r="7" fill="#d03a3a"/>
+<circle cx="667" cy="428" r="7" fill="#d03a3a"/>
+<circle cx="698" cy="428" r="7" fill="#d03a3a"/>
+<circle cx="498" cy="477" r="7" fill="#d03a3a"/>
+<circle cx="472" cy="532" r="7" fill="#d03a3a"/>
+<circle cx="468" cy="584" r="7" fill="#d03a3a"/>
+<circle cx="792" cy="518" r="7" fill="#d03a3a"/>
+<circle cx="770" cy="568" r="7" fill="#d03a3a"/>
+<circle cx="787" cy="624" r="7" fill="#d03a3a"/>
+<circle cx="861" cy="734" r="7" fill="#d03a3a"/>
+<circle cx="861" cy="768" r="7" fill="#d03a3a"/>
+<rect x="815" y="690" width="24" height="26" rx="4" fill="#222"/>
+<text x="848" y="703" text-anchor="start">START</text>
+<text x="903" y="756" text-anchor="start">FINISH</text>
+<text x="885" y="574" text-anchor="start">1. Gerbang kanan</text>
+<text x="650" y="342" text-anchor="middle">2. Lorong atas</text>
+<text x="380" y="538" text-anchor="end">3. Gerbang kiri</text>
+<text x="432" y="690" text-anchor="end">4. Kotak biru: LED biru</text>
+<text x="520" y="768" text-anchor="middle">5. Kotak hijau: LED hijau</text>
+</svg>
